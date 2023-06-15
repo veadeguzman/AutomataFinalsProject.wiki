@@ -7,7 +7,6 @@ Members:
 * Vea Annamika De Guzman
 * Eisley Kirk Maglabe
 * Renbert Rosas
-* Jonathan Verder
 
 GitHub Pages Link: [https://yahan-vdg.github.io/AutomataFinalsProject/#](https://yahan-vdg.github.io/AutomataFinalsProject/#)
 
@@ -38,7 +37,7 @@ They can also see the CFG and PDA of the regular expression they have chosen.
 ## How to Use
 1. Select the regular expression you wish to test strings for or to see what is their CFG and PDA. Once you have selected a regular expression, the canvas will now show the DFA of the chosen regular expression.
 2. (For CFG and PDA) Click on either button: "CFG" to see the CFG or "PDA" to see the PDA.
-3. Click on the pop up to close the pop up shown for the CFG or PDA. You may opt to switch to another regular expression to see their CFG or PDA.
+3. Click outside the pop up to close the pop up shown for the CFG or PDA. You may opt to switch to another regular expression to see their CFG or PDA.
 2. (For DFA) Enter in the textarea box below the DFA shown, the list of strings you wish to validate. Press enter on your keyboard to separate the list items.
 3. Click the button below the textarea box for the program to validate the strings you have entered.
 4. The program will then output buttons labeled "Simulate" next to the strings you have entered in the textarea.
@@ -50,4 +49,4 @@ They can also see the CFG and PDA of the regular expression they have chosen.
 * CFG - Vea Annamika De Guzman
 * PDA - Estelle Marie Dasal
 * UI - Eisley Kirk Maglabe
-* Regex Logic Code
+* Regex Logic Code - Estelle Marie Dasal and Renbert Rosas
